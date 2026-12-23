@@ -1,4 +1,4 @@
-# <img src="https://cdn-static-1.medium.com/_/fp/icons/Medium-Avatar-500x500.svg" alt="Medium Logo" width="32" height="32"> Medium MCP Server (Browser-Based)
+# <img src="https://images.icon-icons.com/3041/PNG/512/medium_logo_icon_189223.png" alt="Medium Logo" width="32" height="32"> Medium MCP Server (Browser-Based)
 
 ## Overview
 Medium MCP (Model Context Protocol) is a browser-based solution for programmatically interacting with Medium's content ecosystem. Since Medium discontinued their public API for new users, this server uses browser automation to provide intelligent and context-aware content management.
