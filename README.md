@@ -42,7 +42,7 @@ Want to understand the full story behind Medium MCP? Check out the comprehensive
 git clone https://github.com/thealidev/mmcp.git
 
 # Navigate to the project directory
-cd medium-mcp-server
+cd mmcp
 
 # Install dependencies
 npm install
