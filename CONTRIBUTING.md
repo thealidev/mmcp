@@ -13,8 +13,8 @@ Thank you for your interest in contributing to Medium MCP Server! This project h
 
 1. **Fork and Clone**
    ```bash
-   git clone https://github.com/jackyckma/medium-mcp-server.git
-   cd medium-mcp-server
+   git clone https://github.com/thealidev/mmcp.git
+   cd mmcp
    ```
 
 2. **Install Dependencies**
