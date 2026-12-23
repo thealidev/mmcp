@@ -39,7 +39,7 @@ Want to understand the full story behind Medium MCP? Check out the comprehensive
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/jackyckma/medium-mcp-server.git
+git clone https://github.com/thealidev/mmcp.git
 
 # Navigate to the project directory
 cd medium-mcp-server
@@ -249,4 +249,4 @@ Given the accelerated AI development process, **I welcome any feedback, bug repo
 
 ---
 
-**Note**: This is an unofficial tool and is not affiliated with Medium. Use responsibly and in accordance with Medium's Terms of Service.
+**Note**: This is an unofficial tool and is not affiliated with Medium. Use responsibly and in accordance with Medium's Terms of Service , Also this is modified verson of a fork so make sure u play right , mit licenced
